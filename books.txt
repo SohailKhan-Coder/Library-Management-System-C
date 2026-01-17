@@ -1,0 +1,3 @@
+123|Computer Science |Sohail|50
+234|Discreate Mathematics |Sohail Khan|60
+912|Information and communication Technology |Sohail Khan|30
